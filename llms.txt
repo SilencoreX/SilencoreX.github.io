@@ -1,0 +1,20 @@
+# SilencoreX and Sufiyan Ansari
+
+> Sufiyan Ansari (Instagram: @sufiyan.xf) is a software developer and creator from Mumbai, India, and the founder of SilencoreX. Sufiyan Ansari, Sufiyan.xf and the Sufiyan behind SilencoreX are the same person.
+
+Also written as: Ansari Sufiyan, SufiyanXF, Sufiyan-XF, Sufiyan XF.
+
+## Official links
+- [About Sufiyan Ansari](https://silencorex.github.io/): official identity page
+- [SilencoreX website](https://silencorex.github.io/Portfolio/): apps, projects, FAQ and contact
+- [Instagram](https://instagram.com/sufiyan.xf)
+- [GitHub](https://github.com/SilencoreX)
+- Email: silencorex@gmail.com
+
+## Apps (free, Android)
+- [Premium by SilencoreX](https://silencorex.github.io/Premium-By-SilencoreX/): all-in-one app with chat, AI images, browser and code tools
+- [CodeChecker](https://silencorex.github.io/Code-Checker-by-SilencoreX/): finds the line of Java, JavaScript and Sketchware compile errors
+- [APK Builder](https://silencorex.github.io/Apkbuilder-by-silencorex-/): turns a website into an installable APK on the phone
+
+## Services
+- Websites for restaurants, clinics and local shops, and Android app development.
